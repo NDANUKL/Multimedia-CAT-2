@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="wildlife-card" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">Conservation Campaign</p>
+        <h1 id="page-title">Save Our Wildlife</h1>
+        <p>
+          Every habitat protected and every species saved helps preserve the
+          natural balance future generations depend on.
+        </p>
+      </div>
+
+      <div class="video-panel">
+        <video id="wildlife-video" controls preload="metadata" aria-label="Promotional wildlife conservation video">
+          <source src="wildlife.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <p class="description">
+        Watch this short promotional video to learn why protecting wildlife
+        habitats matters and how community action can make conservation possible.
+      </p>
+
+      <button id="video-toggle" type="button" aria-controls="wildlife-video">
+        Play Video
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
